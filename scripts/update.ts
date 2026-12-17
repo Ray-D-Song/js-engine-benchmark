@@ -238,6 +238,7 @@ async function getVersion(cmd: string): Promise<string> {
     case "qjs":
       return capture(await run("-h"), /version (\d{4}-\d{2}-\d{2})/);
     case "qjs-ng":
+    case "qjs-cpjit":
       return capture(await run("-h"), /version (\d+\.\d+\.\d+)/);
     case "hermes":
       return capture(await run("--version"), /Hermes release version: (\d+\.\d+\.\d+)/);

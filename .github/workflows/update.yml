@@ -35,7 +35,7 @@ jobs:
     name: bench-${{ matrix.os }}
     steps:
       - uses: actions/checkout@v4
-      - uses: ahaoboy/js-engine-setup@v1
+      - uses: Ray-D-Song/js-engine-setup@main
         with:
           strip: true
       - uses: actions/setup-node@v6
@@ -96,7 +96,7 @@ jobs:
           rm -rf ./windows
           rm -rf ./macos-arm64
 
-          curl -O https://raw.githubusercontent.com/ahaoboy/js-engine-setup/main/info.json
+          curl -O https://raw.githubusercontent.com/Ray-D-Song/js-engine-setup/main/info.json
 
           bun i
           bun run --silent build
